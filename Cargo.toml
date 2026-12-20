@@ -8,7 +8,7 @@ edition = "2021"
 # Verified in CI's MSRV job; the source itself needs nothing newer.
 rust-version = "1.88"
 description = "High-performance terminal braille rendering for images, animations, and graphics"
-license = "MIT OR Apache-2.0"
+license-file = "LICENSE"
 repository = "https://github.com/newjordan/dotmax"
 homepage = "https://dotmax-sable.vercel.app"
 documentation = "https://docs.rs/dotmax"

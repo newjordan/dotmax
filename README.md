@@ -4,7 +4,6 @@ Render anything in terminal braille. Images, GIFs, videos, webcam - one line of 
 
 [![Crates.io](https://img.shields.io/crates/v/dotmax.svg)](https://crates.io/crates/dotmax)
 [![Documentation](https://docs.rs/dotmax/badge.svg)](https://docs.rs/dotmax)
-[![License](https://img.shields.io/crates/l/dotmax.svg)](https://github.com/newjordan/dotmax#license)
 
 **Browse the live style catalog: [dotmax-sable.vercel.app](https://dotmax-sable.vercel.app)**
 
@@ -291,7 +290,7 @@ dotmax stands on other people's work. Direct dependencies, with licenses:
 - `svg`: [resvg](https://github.com/RazrFalcon/resvg) + [usvg](https://github.com/RazrFalcon/resvg) (MPL-2.0)
 - `video`: [ffmpeg-next](https://github.com/zmwangx/rust-ffmpeg) (WTFPL) binding to [FFmpeg](https://ffmpeg.org), which is **LGPL-2.1+ / GPL-2.0+** depending on how your system build was configured
 - `raytracer`: [gltf](https://github.com/gltf-rs/gltf), [anyhow](https://github.com/dtolnay/anyhow) (MIT OR Apache-2.0)
-- `chess`: [shakmaty](https://github.com/niklasf/shakmaty) + [pgn-reader](https://github.com/niklasf/rust-pgn-reader) — **GPL-3.0+**. dotmax itself is MIT OR Apache-2.0, but a binary built with the `chess` feature inherits GPL-3.0 obligations.
+- `chess`: [shakmaty](https://github.com/niklasf/shakmaty) + [pgn-reader](https://github.com/niklasf/rust-pgn-reader) — **GPL-3.0+**. dotmax itself is MITNC-1.0, but a binary built with the `chess` feature inherits GPL-3.0 obligations.
 
 **Development**
 - [criterion](https://github.com/bheisler/criterion.rs), [proptest](https://github.com/proptest-rs/proptest), [tempfile](https://github.com/Stebalien/tempfile), [static_assertions](https://github.com/nvzqz/static-assertions-rs), [tracing-subscriber](https://github.com/tokio-rs/tracing)
@@ -315,4 +314,4 @@ Thank you to every maintainer above.
 
 ## License
 
-MIT OR Apache-2.0
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE)
